@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task_3</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <nav aria-label="..." style="margin-left: 530px; margin-top: 40px;">
+  <ul class="pagination">
+    <li class="page-item"><a href="/descendent.html" class="page-link">Previous</a></li>
+    <li class="page-item active"><a class="page-link" href="/feb16.html">3</a></li>
+    <li class="page-item">
+      <a class="page-link" href="/feb18.html" aria-current="page">4</a>
+    </li>
+    <li class="page-item"><a class="page-link" href="/image.html">5</a></li>
+    <li class="page-item"><a class="page-link" href="/feb18.html">Next</a></li>
+  </ul>
+</nav>
+<br>
+        <form action="">
+            <fieldset>
+                <table>
+                <tr><td><label for="fname">Fullname:</label></td>
+                    <td><input type="text" id="fname" maxlength="20">(max 20 chars a-z and A-Z only)</td>
+                </tr>
+                <tr><td><label for="lname">Lastname</label></td>
+                <td><input type="text" id="lname" maxlength="20">(max 20 chars a-z and A-Z only)</td></tr>
+                <tr>
+                    <td><label for="dob">Date of Birth:</label></td>
+                    <td><input type="date" id="dob"></td>
+                </tr>
+                <tr>
+                    <td><label for="gender">Gender:</label></td>
+                    <td>Male <input type="radio" name="gender" value="male">Female <input type="radio" name="gender" value="female"></td>
+                </tr>
+                <tr>
+                    <td><label for="email">Email:</label></td>
+                    <td><input type="email" id="email"></td>
+                </tr>
+                <tr>
+                    <td><label for="no">Mobile No:</label></td>
+                    <td><input type="number" id="no"></td>
+                </tr>
+                <tr>
+                    <td><label for="address">Address:</label></td>
+                    <td><textarea name="address" id="address"></textarea></td>
+                </tr>
+                <tr>
+                    <td><label for="city">City:</label></td>
+                    <td><input type="text" id="city"></td>
+                </tr>
+                <tr>
+                    <td><label for="pincode">Pin Code:</label></td>
+                    <td><input type="number" id="pincode" maxlength="6">(6 digits only)</td>
+                </tr>
+                <tr>
+                    <td><label for="state">State:</label></td>
+                    <td><input type="text" id="state"></td>
+                </tr>
+                <tr>
+                    <td><label for="country">Country:</label></td>
+                    <td><input type="text" id="country"></td>
+                </tr>
+                <tr>
+                    <td><label for="hobbies">Hobbies:</label></td>
+                    <td><input type="checkbox" name="hobbies" value="reading">Reading
+                        <input type="checkbox" name="hobbies" value="traveling">Traveling
+                        <input type="checkbox" name="hobbies" value="sports">Sports
+                        <input type="checkbox" name="hobbies" value="music">Music
+                        <br>
+                        Others<input type="text">
+                    </td>
+                </tr>
+                </table>
+                <br>
+                <h3>Qualifications:</h3>
+                <table border="1" cellspacing="0">
+                    <tr>
+                        <th>SL.No</th>
+                        <th>Examination</th>
+                        <th>Board</th>
+                        <th>Percentage</th>
+                        <th>Years of pass</th>
+                    </tr>
+                    <tr>
+                        <td>1</td>
+                        <td><input type="text"></td>
+                        <td><input type="text"></td>
+                        <td><input type="number"></td>
+                        <td><input type="number"></td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td><input type="text"></td>
+                        <td><input type="text"></td>
+                        <td><input type="number"></td>
+                        <td><input type="number"></td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td><input type="text"></td>
+                        <td><input type="text"></td>
+                        <td><input type="number"></td>
+                        <td><input type="number"></td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td><input type="text"></td>
+                        <td><input type="text"></td>
+                        <td><input type="number"></td>
+                        <td><input type="number"></td>
+                    </tr>
+                </table>
+                <br>
+                <table>
+                    <tr>
+                    <td><label for="course">Course applied for:</label></td>
+                    <td><select name="course" id="course">
+                        <option value="bca">BCA</option>
+                        <option value="bsc">BSC</option>
+                        <option value="bcom">BCOM</option>
+                        <option value="ba">BA</option>
+                </tr>
+                </table>
+                <br>
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+            </fieldset>
+        </form>
+</body>
+</html>
